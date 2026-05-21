@@ -1,0 +1,6 @@
+{
+  "name": "박수진 포트폴리오",
+  "description": "비상을 꿈꾸는 박수진의 크리에이티브 프론트엔드 개발자 포트폴리오 (비행기 창문 테마 및 인터랙티브 캔버스)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
